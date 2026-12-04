@@ -10,7 +10,7 @@ public class AppTest {
 
         App app = new App();
 
-        assertEquals(30, App.add(10, 20));
+        assertEquals(999, App.add(10, 20));
     }
 
     @Test
