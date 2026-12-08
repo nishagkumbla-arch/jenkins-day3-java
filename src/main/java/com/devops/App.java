@@ -8,7 +8,7 @@ public class App {
 
     public static void main(String[] args) {
 
-        System.out.println("Welcome to DevOps Training");
+        System.out.println("Welcome to DevOps Training and aws");
 
         System.out.println("Java Maven Build");
 
